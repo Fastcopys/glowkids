@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { BrandMark } from "@/components/brand-mark";
 import { getPortalIdentity } from "@/lib/auth";
 import { ResponsiveSidebar } from "@/components/responsive-sidebar";
 
@@ -23,8 +24,8 @@ export default async function FamilyPortalLayout({ children }: { children: React
     <div className="portal-shell">
       <ResponsiveSidebar className="portal-sidebar">
         {homeHref
-          ? <Link className="brand" href={homeHref}><span className="brand-mark" aria-hidden="true"><span /><span /><span /></span><span><strong>Glow</strong>Kids</span></Link>
-          : <span className="brand"><span className="brand-mark" aria-hidden="true"><span /><span /><span /></span><span><strong>Glow</strong>Kids</span></span>}
+          ? <Link className="brand" href={homeHref}><BrandMark /><span><strong>Glow</strong>Kids</span></Link>
+          : <span className="brand"><BrandMark /><span><strong>Glow</strong>Kids</span></span>}
         <nav>
           {identity.permissions.includes("family.view") && <Link href="/portal-familias">Resumen</Link>}
           {identity.permissions.includes("family.appointments.view") && <Link href="/portal-familias/citas">Citas y horarios</Link>}

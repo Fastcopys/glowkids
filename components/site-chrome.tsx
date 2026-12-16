@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { BrandMark } from "@/components/brand-mark";
 import { APPOINTMENT_WHATSAPP_HREF } from "@/lib/whatsapp";
 
 function SignInIcon() {
@@ -16,7 +17,7 @@ export function SiteHeader() {
     <header className="site-header inner-header">
       <div className="container nav-wrap">
         <Link className="brand" href="/" aria-label="GlowKids, inicio">
-          <span className="brand-mark" aria-hidden="true"><span /><span /><span /></span>
+          <BrandMark />
           <span><strong>Glow</strong>Kids</span>
         </Link>
         <nav className="desktop-nav" aria-label="Navegación principal">
@@ -58,7 +59,7 @@ export function SiteFooter() {
       <div className="container footer-grid">
         <div>
           <Link className="brand brand-light" href="/">
-            <span className="brand-mark" aria-hidden="true"><span /><span /><span /></span>
+            <BrandMark />
             <span><strong>Glow</strong>Kids</span>
           </Link>
           <p>Atención terapéutica infantil, humana y especializada en Guayaquil.</p>

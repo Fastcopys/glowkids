@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { BrandMark } from "@/components/brand-mark";
 import { getPortalIdentity } from "@/lib/auth";
 import { ResponsiveSidebar } from "@/components/responsive-sidebar";
 
@@ -13,7 +14,7 @@ export default async function TherapistPortalLayout({ children }: { children: Re
     <div className="portal-shell">
       <ResponsiveSidebar className="portal-sidebar">
         <Link className="brand" href={homeHref}>
-          <span className="brand-mark" aria-hidden="true"><span /><span /><span /></span>
+          <BrandMark />
           <span><strong>Glow</strong>Kids</span>
         </Link>
         <nav>

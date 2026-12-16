@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BrandMark } from "@/components/brand-mark";
 import { UnifiedLoginForm } from "@/components/unified-login-form";
 
 export const metadata: Metadata = { title: "Iniciar sesión | GlowKids", robots: { index: false, follow: false } };
@@ -10,7 +11,7 @@ export default function LoginPage() {
     <main className="admin-login-page">
       <section className="admin-login-card">
         <Link className="brand" href="/" aria-label="GlowKids, inicio">
-          <span className="brand-mark" aria-hidden="true"><span /><span /><span /></span>
+          <BrandMark />
           <span><strong>Glow</strong>Kids</span>
         </Link>
         <p className="eyebrow">Acceso seguro</p>

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { BrandMark } from "@/components/brand-mark";
 import { getAdminIdentity } from "@/lib/auth";
 import { ResponsiveSidebar } from "@/components/responsive-sidebar";
 
@@ -27,8 +28,8 @@ export default async function AdminLayout({ children }: { children: ReactNode })
     <div className="admin-shell">
       <ResponsiveSidebar className="admin-sidebar">
         {homeHref
-          ? <Link className="brand" href={homeHref}><span className="brand-mark" aria-hidden="true"><span /><span /><span /></span><span><strong>Glow</strong>Kids</span></Link>
-          : <span className="brand"><span className="brand-mark" aria-hidden="true"><span /><span /><span /></span><span><strong>Glow</strong>Kids</span></span>}
+          ? <Link className="brand" href={homeHref}><BrandMark /><span><strong>Glow</strong>Kids</span></Link>
+          : <span className="brand"><BrandMark /><span><strong>Glow</strong>Kids</span></span>}
         <nav aria-label="Panel administrativo">
           {visibleNavigation.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
           {identity.roles.includes("Superadministrador") && <Link href="/admin/roles">Roles y accesos</Link>}
