@@ -1,0 +1,44 @@
+{
+  "name": "clinica",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "db:seed": "node prisma/seed.mjs",
+    "db:start": "node scripts/start-local-db.mjs",
+    "db:setup": "node scripts/setup-local-db.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.12.0",
+    "mammoth": "^1.13.1",
+    "next": "16.5.1",
+    "nodemailer": "^10.6.6",
+    "otplib": "^13.6.0",
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanitize-html": "^2.18.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@embedded-postgres/windows-x64": "^19.0.0-beta.20",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^22.20.8",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.16.2",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "prisma": "^6.12.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}
